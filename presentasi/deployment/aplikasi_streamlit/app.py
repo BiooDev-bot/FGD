@@ -63,9 +63,10 @@ with st.sidebar:
         st.markdown(f"- Resep: **{resep.get('exp', '-')}** (YOLO26n + oklusi sintetis), imgsz {info.get('imgsz', 640)}\n"
                     f"- Kelas: " + ", ".join(f"{NAMA_INDONESIA.get(k, k)} ({k})" for k in info.get("kelas", [])))
     if uji:
+        koma = lambda x, d: f"{x:.{d}f}".replace(".", ",")  # noqa: E731  (desimal gaya Indonesia)
         st.markdown("**Hasil di test SIXray** (seed 0):")
-        st.markdown(f"- mAP@50: **{uji['mAP50']:.3f}** · mAP@50:95: **{uji['mAP50_95']:.3f}**\n"
-                    f"- Barang ditemukan (conf 0,25): **{uji['recall_tetap'] * 100:.1f}%**\n"
+        st.markdown(f"- mAP@50: **{koma(uji['mAP50'], 3)}** · mAP@50:95: **{koma(uji['mAP50_95'], 3)}**\n"
+                    f"- Barang ditemukan (conf 0,25): **{koma(uji['recall_tetap'] * 100, 1)}%**\n"
                     f"- Tas berbahaya tanpa kotak: {uji['tas_berbahaya_tanpa_kotak']}\n"
                     f"- Tas bersih beralarm: {uji['tas_bersih_beralarm']}")
     st.caption(f"Batas ukuran unggahan: {BATAS_MB} MB. Server gratis hanya memakai CPU, jadi satu gambar "
