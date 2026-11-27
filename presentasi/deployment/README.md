@@ -100,6 +100,11 @@ tidak dibuka.
 
 3. Klik **Deploy**. Pemasangan pertama butuh ±3–5 menit (mengunduh PyTorch CPU dan Ultralytics).
 
+**Hasil uji setelah online (27-11-2026):** aplikasi dibuka dengan browser, contoh `POS_P04623.jpg` dipilih, lalu
+muncul status **ADA BARANG TERLARANG** dengan kunci pas 0,94 dan tang 0,88. Waktu inferensi di CPU server ±0,4 detik.
+
+![Aplikasi online di Streamlit Community Cloud](tangkapan_layar_aplikasi.png)
+
 **Mengapa file pendukungnya seperti ini:**
 
 | File | Alasan |
