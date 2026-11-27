@@ -1,0 +1,32 @@
+{
+  "aturan": {
+    "warna": "RGB pseudo-color (tanpa grayscale)",
+    "stretch": {
+      "aktif": true,
+      "ukuran": [
+        640,
+        640
+      ],
+      "keterangan": "Gambar latih adalah ekspor Roboflow 640x640 stretch; demo menerapkan stretch yang sama."
+    },
+    "potong_margin": {
+      "aktif": true,
+      "ambang_putih": 235,
+      "min_porsi_putih": 0.985,
+      "sisakan_px": 2,
+      "min_potong_px": 4
+    }
+  },
+  "sidik_jari_sha256": "2835b76ae37c0e2e",
+  "dibekukan": "2026-11-25T19:05:02",
+  "status_gerbang_audit": "BELUM DIAUDIT (uji coba dengan --lewati-gerbang)",
+  "keterbatasan": [
+    "Rasio aspek asli hilang karena stretch 640x640 (bila stretch aktif)."
+  ],
+  "beda_train_vs_demo": "55 gambar latih punya jendela potong yang diperluas agar kotak utuh (demo tidak tahu letak kotak).",
+  "uji_konsistensi": {
+    "sampel": 50,
+    "cocok": 50,
+    "beda": 0
+  }
+}

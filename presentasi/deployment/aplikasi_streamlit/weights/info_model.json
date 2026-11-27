@@ -1,0 +1,38 @@
+{
+  "sumber": "workflow/hasil/3_modeling/model_A_sixray_terpilih.json",
+  "resep": {
+    "exp": "E2",
+    "arsitektur": "yolo",
+    "pakai_oklusi_sintetis": true,
+    "imgsz": 960,
+    "bobot_awal": "pra-latih COCO (BUKAN bobot hasil OPIXray)"
+  },
+  "seed": 0,
+  "val": {
+    "epoch": 100,
+    "mAP50": 0.85423,
+    "mAP50-95": 0.59405,
+    "precision": 0.91406,
+    "recall": 0.7597,
+    "jumlah_epoch_dijalankan": 100
+  },
+  "bobot_asal": "workflow/hasil/3_modeling/runs/sixray_A-E2_s0/weights/best.pt",
+  "kelas": [
+    "Gun",
+    "Knife",
+    "Pliers",
+    "Scissors",
+    "Wrench"
+  ],
+  "imgsz": 960,
+  "jenis_model": "DetectionModel",
+  "uji_test_sixray": {
+    "catatan": "Test SIXray: 827 tas berisi barang (1.555 kotak) + 827 tas bersih; conf 0,25, IoU 0,5",
+    "mAP50": 0.8843,
+    "mAP50_95": 0.6291,
+    "recall_tetap": 0.8347,
+    "barang_lolos": "257 dari 1.555",
+    "tas_berbahaya_tanpa_kotak": "33 dari 827 (4,0%)",
+    "tas_bersih_beralarm": "0 dari 827 (IK 95% 0–0,46%)"
+  }
+}

@@ -1,0 +1,4 @@
+﻿split,Gambar berisi barang,Porsi,kotak,Gun,Knife,Pliers,Scissors,Wrench
+train,6633,80.0%,12593,3552,1685,4283,859,2214
+val,830,10.0%,1512,400,194,504,121,293
+test,827,10.0%,1555,430,201,527,125,272

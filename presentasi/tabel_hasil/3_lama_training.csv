@@ -1,0 +1,7 @@
+﻿Run,imgsz,Epoch dijalankan,Epoch terbaik,Lama (jam)
+opixray_E0_s0,640,60,40,1.4
+opixray_E1_s0,960,64,44,3.0
+opixray_E2_s0,960,70,50,4.3
+opixray_E3_s0,960,71,51,3.5
+sixray_A-E2_s0,960,100,100,11.0
+TOTAL,,,,23.2

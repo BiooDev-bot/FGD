@@ -1,0 +1,5 @@
+﻿split,Gambar,Kotak,Gun,Knife,Pliers,Scissors,Wrench,Gambar tanpa kotak,Gambar multi-kelas
+train,5806,10899,3024,1473,3680,779,1943,0,1606
+valid,1660,3176,888,442,1110,206,530,0,460
+test,829,1593,474,169,524,120,306,0,218
+semua,8295,15668,4386,2084,5314,1105,2779,0,2284

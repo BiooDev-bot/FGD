@@ -1,0 +1,13 @@
+﻿Parameter,Nilai,Alasan
+hsv_h,0.0,Warna tidak diubah: warna X-Ray = jenis bahan
+hsv_s,0.0,Sama dengan hsv_h
+hsv_v,0.0,Kecerahan tidak diubah: hindari mengubah intensitas serapan
+mosaic,1.0,Menggabung 4 gambar: menghasilkan benda terpotong dan tertutup
+close_mosaic,10,Mosaic dimatikan pada 10 epoch terakhir
+fliplr,0.5,Flip kiri-kanan aman untuk citra bagasi
+flipud,0.0,Flip atas-bawah tidak dipakai
+scale,0.5,Variasi ukuran (default)
+translate,0.1,Variasi posisi (default)
+degrees,0.0,Rotasi tidak dipakai: mengubah bentuk kotak benda tipis
+mixup,0.0,"Tidak dipakai: Mixup biasa terbukti merugikan citra X-Ray (Liu dkk., 2025)"
+augmentations,[],Albumentations bawaan Ultralytics dimatikan (berisi ToGray dan CLAHE yang bertentangan dengan flow)

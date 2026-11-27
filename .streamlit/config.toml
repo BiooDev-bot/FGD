@@ -1,0 +1,8 @@
+# Setelan Streamlit untuk aplikasi di presentasi/deployment/aplikasi_streamlit/.
+# Streamlit Community Cloud menjalankan aplikasi dari root repo, jadi setelan dibaca dari folder ini.
+[server]
+# D5: batas ukuran unggahan (MB)
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false

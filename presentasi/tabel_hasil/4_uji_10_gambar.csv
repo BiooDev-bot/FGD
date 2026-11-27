@@ -1,0 +1,11 @@
+﻿Gambar,Sebenarnya,Status aplikasi,Deteksi,Waktu (ms),Sesuai?
+POS_P02918,berisi barang,ADA BARANG TERLARANG,Gun 0.91,1023,ya
+POS_P03699,berisi barang,ADA BARANG TERLARANG,Gun 0.93,41,ya
+POS_P04623,berisi barang,ADA BARANG TERLARANG,"Wrench 0.94, Pliers 0.88",15,ya
+POS_P05425,berisi barang,ADA BARANG TERLARANG,"Wrench 0.91, Wrench 0.49",14,ya
+POS_P05694,berisi barang,ADA BARANG TERLARANG,Pliers 0.91,16,ya
+POS_P08648,berisi barang,ADA BARANG TERLARANG,Scissors 0.90,13,ya
+NEG_N0000369,tas bersih,tidak terdeteksi,-,14,ya
+NEG_N0003970,tas bersih,tidak terdeteksi,-,15,ya
+NEG_N0004380,tas bersih,tidak terdeteksi,-,44,ya
+NEG_N0010353,tas bersih,tidak terdeteksi,-,13,ya

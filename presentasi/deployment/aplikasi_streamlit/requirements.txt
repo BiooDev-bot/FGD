@@ -1,0 +1,17 @@
+# Dependensi aplikasi untuk Streamlit Community Cloud (Linux, Python 3.12, tanpa GPU).
+# Versi DIPIN sesuai lingkungan saat model dilatih dan diuji (Flow FGD D6).
+#
+# - PyTorch versi CPU diambil dari indeks resmi PyTorch: jauh lebih kecil daripada versi CUDA.
+# - "ultralytics-opencv-headless" berisi kode Ultralytics yang sama persis (8.4.67), tetapi memakai
+#   OpenCV versi headless sehingga tidak membutuhkan libGL (penyebab error paling umum di Streamlit Cloud).
+# - File yang sama juga bisa dipakai di laptop Windows/Linux tanpa GPU: pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.67.0
+ultralytics-opencv-headless==8.4.67
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+opencv-python-headless==4.13.0.92
+numpy==2.3.5
+pandas==2.3.3
+pillow==12.0.0
+pyyaml==6.0.3

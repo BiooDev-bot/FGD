@@ -1,0 +1,5 @@
+﻿,Tas berisi barang,Tas bersih,Rasio bersih : berisi
+train,6633,6635,1.0
+val,830,830,1.0
+test,827,827,1.0
+total,8290,8292,1.0

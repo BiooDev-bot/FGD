@@ -1,0 +1,9 @@
+# Dibaca saat aplikasi dijalankan dari folder ini (streamlit run app.py).
+# Untuk Streamlit Community Cloud, salinan yang sama ada di .streamlit/ pada root repo.
+[server]
+# D5: batas ukuran unggahan (MB)
+maxUploadSize = 10
+headless = true
+
+[browser]
+gatherUsageStats = false

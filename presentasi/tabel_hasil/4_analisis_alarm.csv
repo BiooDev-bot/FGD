@@ -1,0 +1,6 @@
+﻿Run,Recall kelas benar,Recall jenis apa saja,Tas berbahaya dinyatakan aman,… di OL1,… di OL3,Tas bersih beralarm
+opixray_E0_s0,0.86,0.889,139 dari 1776 (7.8%),62,34,- (test tanpa tas bersih)
+opixray_E1_s0,0.89,0.919,87 dari 1776 (4.9%),37,29,- (test tanpa tas bersih)
+opixray_E2_s0,0.903,0.932,61 dari 1776 (3.4%),22,24,- (test tanpa tas bersih)
+opixray_E3_s0,0.882,0.916,90 dari 1776 (5.1%),32,35,- (test tanpa tas bersih)
+sixray_A-E2_s0,0.835,0.844,33 dari 827 (4.0%),-,-,0 dari 827

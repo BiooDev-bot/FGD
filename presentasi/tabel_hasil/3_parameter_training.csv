@@ -1,0 +1,11 @@
+﻿Parameter,OPIXray (E2),SIXray (model A),Arti
+imgsz,960,960,Ukuran sisi gambar saat masuk model
+batch,8,8,Jumlah gambar per langkah (sesuai VRAM 8 GB)
+epochs,100,100,Batas maksimum putaran melihat seluruh data latih
+patience,20,20,Early stopping: berhenti bila mAP@50:95 VAL tidak membaik 20 epoch
+optimizer,auto,auto,Default Ultralytics (tidak dituning)
+seed,0,0,Angka acak awal (0 = eksplorasi; 1–2 dijadwalkan di Kaggle)
+deterministic,True,True,Mode deterministik: hasil bisa diulang
+amp,True,True,Automatic Mixed Precision: hemat memori dan lebih cepat
+pretrained,True,True,"Mulai dari bobot pra-latih COCO, bukan dari nol"
+close_mosaic,10,10,Mosaic dimatikan di 10 epoch terakhir
