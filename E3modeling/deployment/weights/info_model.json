@@ -1,0 +1,206 @@
+{
+  "model": "E3 (YOLO26n + oklusi sintetis + atensi prior material P3/P4)",
+  "dataset": "SIXray (test: tas berbahaya + tas bersih 1:1)",
+  "imgsz": 960,
+  "seed": 0,
+  "seed_terpilih": 0,
+  "alasan_pilih": "mAP@50:95 VAL tertinggi di antara seed yang selesai (test tidak dipakai untuk memilih)",
+  "seed_dievaluasi": [
+    0
+  ],
+  "val_per_seed": {
+    "0": {
+      "epoch": 97,
+      "mAP50": 0.85838,
+      "mAP50-95": 0.59768,
+      "precision": 0.86521,
+      "recall": 0.78771,
+      "jumlah_epoch_dijalankan": 100
+    }
+  },
+  "val_terbaik": {
+    "epoch": 97,
+    "mAP50": 0.85838,
+    "mAP50-95": 0.59768,
+    "precision": 0.86521,
+    "recall": 0.78771,
+    "jumlah_epoch_dijalankan": 100
+  },
+  "test": {
+    "mAP50": 0.8859393990800157,
+    "mAP50-95": 0.6242528916880066,
+    "precision": 0.8901784658169717,
+    "recall": 0.8292073117670435,
+    "recall_tetap": 0.845016077170418,
+    "precision_tetap": 0.8725099601593626,
+    "FN": 241,
+    "FP": 192,
+    "GT": 1555
+  },
+  "per_kelas": {
+    "Gun": {
+      "precision": 0.9494394515737361,
+      "recall": 0.9302325581395349,
+      "mAP50": 0.959987633891855,
+      "mAP50-95": 0.7225409728858219,
+      "recall_tetap": 0.9465116279069767
+    },
+    "Knife": {
+      "precision": 0.8755683899149186,
+      "recall": 0.8401870349683299,
+      "mAP50": 0.8842814185747596,
+      "mAP50-95": 0.5816283239089243,
+      "recall_tetap": 0.8407960199004975
+    },
+    "Pliers": {
+      "precision": 0.8814911402873735,
+      "recall": 0.8045540796963947,
+      "mAP50": 0.8740551955669228,
+      "mAP50-95": 0.62303939748938,
+      "recall_tetap": 0.8159392789373814
+    },
+    "Scissors": {
+      "precision": 0.9012736775465588,
+      "recall": 0.84,
+      "mAP50": 0.9010599052783671,
+      "mAP50-95": 0.5984560686803623,
+      "recall_tetap": 0.84
+    },
+    "Wrench": {
+      "precision": 0.8431196697622714,
+      "recall": 0.7310628860309587,
+      "mAP50": 0.8103128420881738,
+      "mAP50-95": 0.5955996954755443,
+      "recall_tetap": 0.7463235294117647
+    }
+  },
+  "alarm": {
+    "Tas berbahaya TANPA alarm (dinyatakan aman)": {
+      "jumlah": 27,
+      "dari": 827,
+      "persen": 3.264812575574365
+    },
+    "Tas bersih yang membunyikan alarm palsu": {
+      "jumlah": 2,
+      "dari": 827,
+      "persen": 0.2418379685610641
+    },
+    "Barang ditandai (kelas benar)": {
+      "jumlah": 1314,
+      "dari": 1555,
+      "persen": 84.50160771704181
+    },
+    "Barang tertutup kotak jenis apa saja": {
+      "jumlah": 1366,
+      "dari": 1555,
+      "persen": 87.84565916398714
+    }
+  },
+  "efisiensi": {
+    "E3": {
+      "params": 2511666,
+      "params_juta": 2.511666,
+      "GFLOPs": 13.025649600000001,
+      "fps_model_saja": 99.7129927699252,
+      "fps_ujung_ke_ujung": 63.8813667289979,
+      "perangkat": "cuda"
+    },
+    "E2 (model A)": {
+      "params": 2505750,
+      "params_juta": 2.50575,
+      "GFLOPs": 13.005849600000001,
+      "fps_model_saja": 115.42435243633159,
+      "fps_ujung_ke_ujung": 71.8339923244696,
+      "perangkat": "cuda"
+    }
+  },
+  "gamma": {
+    "model.16": -0.406494140625,
+    "model.19": 0.2330322265625
+  },
+  "lama_training_jam": 11.5,
+  "stabilitas": {
+    "E3 seed 0": {
+      "mAP@50": 0.8859393990800157,
+      "mAP@50:95": 0.6242528916880066,
+      "Precision": 0.8901784658169717,
+      "Recall": 0.8292073117670435,
+      "Recall tetap (0,25)": 0.845016077170418,
+      "FN (barang lolos)": 241.0,
+      "FP (alarm palsu kotak)": 192.0,
+      "Tas berbahaya tanpa alarm": 27.0,
+      "Tas bersih beralarm": 2.0
+    }
+  },
+  "pembanding_E2": {
+    "mAP@50": 0.8843363849730306,
+    "mAP@50:95": 0.6291425340468085,
+    "Precision": 0.9313836858959734,
+    "Recall": 0.7955946022692175,
+    "Recall tetap (0,25)": 0.8340836012861736,
+    "FN (barang lolos)": 258.0,
+    "FP (alarm palsu kotak)": 216.0,
+    "Tas berbahaya tanpa alarm": 33.0,
+    "Tas bersih beralarm": 0.0
+  },
+  "E3_seed0": {
+    "mAP@50": 0.8859393990800157,
+    "mAP@50:95": 0.6242528916880066,
+    "Precision": 0.8901784658169717,
+    "Recall": 0.8292073117670435,
+    "Recall tetap (0,25)": 0.845016077170418,
+    "FN (barang lolos)": 241.0,
+    "FP (alarm palsu kotak)": 192.0,
+    "Tas berbahaya tanpa alarm": 27.0,
+    "Tas bersih beralarm": 2.0
+  },
+  "mcnemar": {
+    "hanya_E3": 73,
+    "hanya_E2": 56,
+    "p_value": 0.15865371419232263
+  },
+  "atensi": {
+    "model.16": {
+      "lokasi": "P3 (stride 8)",
+      "gamma": -0.406494140625,
+      "spasial_rata2": 0.998332679271698,
+      "spasial_p5": 0.9973224997520447,
+      "spasial_p95": 0.9991925358772278,
+      "korelasi_logam": -0.004099488732585899,
+      "channel_min": 0.30451008677482605,
+      "channel_maks": 0.7022145390510559,
+      "channel_variasi": 0.024383436888456345,
+      "channel_selisih_pos_neg": 0.019443973898887634,
+      "faktor_min": 0.6764193773269653,
+      "faktor_median": 0.7940706014633179,
+      "faktor_maks": 0.9039552807807922,
+      "jumlah_gambar": 120.0
+    },
+    "model.19": {
+      "lokasi": "P4 (stride 16)",
+      "gamma": 0.2330322265625,
+      "spasial_rata2": 0.9777994751930237,
+      "spasial_p5": 0.9715192317962646,
+      "spasial_p95": 0.9829298853874207,
+      "korelasi_logam": -0.17448291052784054,
+      "channel_min": 0.22539304196834564,
+      "channel_maks": 0.7527391910552979,
+      "channel_variasi": 0.03620901703834534,
+      "channel_selisih_pos_neg": 0.029573868960142136,
+      "faktor_min": 1.0277835130691528,
+      "faktor_median": 1.1065099239349365,
+      "faktor_maks": 1.1981830596923828,
+      "jumlah_gambar": 120.0
+    }
+  },
+  "bobot_asal": "hasil\\3_modeling\\runs\\sixray_E3_s0\\weights\\best.pt",
+  "kelas": [
+    "Gun",
+    "Knife",
+    "Pliers",
+    "Scissors",
+    "Wrench"
+  ],
+  "resep": "YOLO26n + oklusi sintetis (resep E2) + atensi prior material P3/P4; bobot awal COCO",
+  "status": "final"
+}

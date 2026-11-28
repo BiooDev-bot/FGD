@@ -1,0 +1,9 @@
+# Dibaca saat aplikasi dijalankan dari folder ini (streamlit run app.py).
+# Di Streamlit Community Cloud hanya .streamlit/config.toml di ROOT repo yang dibaca (dipakai bersama aplikasi model A,
+# isinya maxUploadSize = 10). Tampilan khas E3 dibuat lewat CSS di app.py, jadi tidak bergantung pada file ini.
+[server]
+maxUploadSize = 10
+headless = true
+
+[browser]
+gatherUsageStats = false

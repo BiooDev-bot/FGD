@@ -1,0 +1,5 @@
+# Tidak ikut ke repo aplikasi: cache Python, hasil uji lokal, tangkapan layar mentah (PNG besar).
+# Tangkapan layar ringkas (JPG) untuk README tetap ikut.
+__pycache__/
+hasil_uji/
+tangkapan_layar/*.png
