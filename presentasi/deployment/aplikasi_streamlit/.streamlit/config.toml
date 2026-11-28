@@ -1,5 +1,6 @@
-# Dibaca saat aplikasi dijalankan dari folder ini (streamlit run app.py).
-# Untuk Streamlit Community Cloud, salinan yang sama ada di .streamlit/ pada root repo.
+# Config tingkat skrip untuk aplikasi ini. Streamlit (versi yang dipin di requirements.txt) membaca file ini dari folder
+# yang sama dengan app.py, juga di Streamlit Community Cloud, dan nilainya menimpa .streamlit/config.toml di root repo.
+# Karena itu tema di bawah hanya berlaku untuk aplikasi ini; aplikasi lain di repo yang sama tidak ikut berubah.
 [server]
 # D5: batas ukuran unggahan (MB)
 maxUploadSize = 10
@@ -7,3 +8,11 @@ headless = true
 
 [browser]
 gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#e50914"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#161616"
+textColor = "#ffffff"
+font = "sans serif"
